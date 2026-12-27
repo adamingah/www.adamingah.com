@@ -1,16 +1,35 @@
 ---
 title: Train Tracker
 year: 2026
-description: A DIY transit display built from an open-source design by Eastside Urbanism.
+description: A DIY transit display with animated night scenes and a Mac app to customize it.
 ---
+<div style="display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0;">
+  <img src="{{ '/assets/img/photos/trackertrains.jpg' | relative_url }}" alt="The tracker mounted high on a wall, showing the next 1 Line and 2 Line trains" style="flex:1 1 260px;min-width:0;">
+  <img src="{{ '/assets/img/photos/trackerskyline.jpg' | relative_url }}" alt="The tracker showing its Seattle skyline night scene, with a Ferris wheel, towers and the moon" style="flex:1 1 260px;min-width:0;">
+</div>
+
 <p>Here she is! This is how to <a href="https://eastsideurbanism.org/transit-tracker/" target="_blank">build</a>
 one of these things. THANK YOU to Eastside Urbanism for making this open source!</p>
 
-<p>Some things I'm working on modifying:</p>
+<h2>Night scenes</h2>
+
+<p>This was super bright at night when I sleep, so now it dims itself, either at set times or from sunset to sunrise. When no trains are running, it shows an animated night scene instead of a blank message. There are nine of them, including a scrolling Seattle skyline, and it can shuffle to a different one each night. The moon matches the real moon's phase.</p>
+
+<img src="{{ '/assets/img/photos/nightscenes.png' | relative_url }}" alt="Pixel art night scenes: a Seattle skyline, a purple neon city and a rainy market street" class="responsive-image">
+
+<p>The firmware is on <a href="https://github.com/adamingah/transit-tracker/tree/night-sky/firmware/custom" target="_blank">my fork</a>.</p>
+
+<h2>Mac app</h2>
+
+<p>I also have a Mac app that changes the tracker's settings over Wi-Fi. It shows a live preview of the display, lets you add stops from a map, and can play any night scene on the tracker. You can <a href="https://github.com/adamingah/transit-tracker-configurator/releases/latest" target="_blank">download it</a> or look at the <a href="https://github.com/adamingah/transit-tracker-configurator" target="_blank">code</a>.</p>
+
+<img src="{{ '/assets/img/photos/trackerapp.jpg' | relative_url }}" alt="The Mac app showing a preview of the Seattle skyline scene and a grid of night scenes to pick from" class="responsive-image">
+
+<h2>Still working on</h2>
 <ul>
   <li>3D printed case — I want something that can fit on my 3D printer and mount to a wall easily</li>
   <li>There's some weird display bug where the text truncates and bleeds onto the next display</li>
-  <li>This is super bright at night when I sleep, I'd like to dim it between certain hours</li>
+  <li>USB mode for the app, as a backup for when Wi-Fi isn't working</li>
 </ul>
 
 <p>Stay tuned for updates!</p>
